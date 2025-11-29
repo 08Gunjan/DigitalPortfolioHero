@@ -1,0 +1,25 @@
+Paytm logo
+Paytm
+Paytm
+1 yr 3 mos1 yr 3 mos
+RemoteRemote
+Software Engineer | Product Owner
+Software Engineer | Product Owner
+Full-timeFull-time
+Jun 2022 - Mar 2023 · 10 mosJun 2022 to Mar 2023 · 10 mos
+• 𝗕𝘂𝗶𝗹𝘁 𝗮𝗻𝗱 𝗼𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗱 𝟭𝟬+ 𝗥𝗘𝗦𝗧𝗳𝘂𝗹 𝗔𝗣𝗜𝘀 for the Insurance Agent Onboarding platform using 𝗞𝗼𝘁𝗹𝗶𝗻 and 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, reducing backend response time by 𝟯𝟱% and supporting smoother data exchange between services.
+ • 𝗗𝗲𝘀𝗶𝗴𝗻𝗲𝗱 𝗮𝗻𝗱 𝗱𝗲𝗽𝗹𝗼𝘆𝗲𝗱 𝗺𝗶𝗰𝗿𝗼𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀-𝗯𝗮𝘀𝗲𝗱 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 for onboarding workflows, enabling modular development, independent scaling, and faster feature rollouts.
+ • 𝗧𝗲𝘀𝘁𝗲𝗱 𝗮𝗻𝗱 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗲𝗱 𝗮𝗹𝗹 𝗔𝗣𝗜 𝗲𝗻𝗱𝗽𝗼𝗶𝗻𝘁𝘀 using Postman, enabling early bug detection and cutting QA turnaround time by 𝟮𝟬%.
+ • 𝗥𝗲𝘀𝗼𝗹𝘃𝗲𝗱 𝟭𝟱+ 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 𝗶𝘀𝘀𝘂𝗲𝘀, collaborating with product and QA teams to reduce average incident resolution time from 4 hours to 𝟮.𝟱 hours, improving service reliability.
+ • 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗲𝗱 𝗞𝗮𝗳𝗸𝗮 𝗳𝗼𝗿 𝗮𝘀𝘆𝗻𝗰𝗵𝗿𝗼𝗻𝗼𝘂𝘀 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝗰𝗮𝘁𝗶𝗼𝗻 between microservices, increasing message throughput and system scalability under high-load scenarios.• 𝗕𝘂𝗶𝗹𝘁 𝗮𝗻𝗱 𝗼𝗽𝘁𝗶𝗺𝗶𝘀𝗲𝗱 𝟭𝟬+ 𝗥𝗘𝗦𝗧𝗳𝘂𝗹 𝗔𝗣𝗜𝘀 for the Insurance Agent Onboarding platform using 𝗞𝗼𝘁𝗹𝗶𝗻 and 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, reducing backend response time by 𝟯𝟱% and supporting smoother data exchange between services.   • 𝗗𝗲𝘀𝗶𝗴𝗻𝗲𝗱 𝗮𝗻𝗱 𝗱𝗲𝗽𝗹𝗼𝘆𝗲𝗱 𝗺𝗶𝗰𝗿𝗼𝘀𝗲𝗿𝘃𝗶𝗰𝗲𝘀-𝗯𝗮𝘀𝗲𝗱 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 for onboarding workflows, enabling modular development, independent scaling, and faster feature rollouts.   • 𝗧𝗲𝘀𝘁𝗲𝗱 𝗮𝗻𝗱 𝘃𝗮𝗹𝗶𝗱𝗮𝘁𝗲𝗱 𝗮𝗹𝗹 𝗔𝗣𝗜 𝗲𝗻𝗱𝗽𝗼𝗶𝗻𝘁𝘀 using Postman, enabling early bug detection and cutting QA turnaround time by 𝟮𝟬%.   • 𝗥𝗲𝘀𝗼𝗹𝘃𝗲𝗱 𝟭𝟱+ 𝗰𝗿𝗶𝘁𝗶𝗰𝗮𝗹 𝗽𝗿𝗼𝗱𝘂𝗰𝘁𝗶𝗼𝗻 𝗶𝘀𝘀𝘂𝗲𝘀, collaborating with product and QA teams to reduce average incident resolution time from 4 hours to 𝟮.𝟱 hours, improving service reliability.   • 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗲𝗱 𝗞𝗮𝗳𝗸𝗮 𝗳𝗼𝗿 𝗮𝘀𝘆𝗻𝗰𝗵𝗿𝗼𝗻𝗼𝘂𝘀 𝗰𝗼𝗺𝗺𝘂𝗻𝗶𝗰𝗮𝘁𝗶𝗼𝗻 between microservices, increasing message throughput and system scalability under high-load scenarios.
+JUnit, Mockk and +11 skills
+Software Development Engineer Intern
+Software Development Engineer Intern
+InternshipInternship
+Jan 2022 - Jun 2022 · 6 mosJan 2022 to Jun 2022 · 6 mos
+• 𝗗𝗲𝗹𝗶𝘃𝗲𝗿𝗲𝗱 𝗮 𝗥𝗘𝗦𝗧𝗳𝘂𝗹 𝗘-𝗟𝗶𝗯𝗿𝗮𝗿𝘆 𝗠𝗩𝗣 in 8 weeks using 𝗞𝗼𝘁𝗹𝗶𝗻, 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, and 𝗠𝘆𝗦𝗤𝗟, enabling book and author CRUD with filtering and pagination to improve content discoverability.
+ • 𝗔𝗽𝗽𝗹𝗶𝗲𝗱 𝗰𝗹𝗲𝗮𝗻 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝗽𝗿𝗶𝗻𝗰𝗶𝗽𝗹𝗲𝘀 and scalable controller-service design, reducing technical debt and enabling faster feature iterations.
+ • 𝗜𝗻𝗰𝗿𝗲𝗮𝘀𝗲𝗱 𝘁𝗲𝘀𝘁 𝗰𝗼𝘃𝗲𝗿𝗮𝗴𝗲 𝗶𝗻 𝗮𝗻 𝗲𝘅𝗶𝘀𝘁𝗶𝗻𝗴 𝗰𝗼𝗱𝗲𝗯𝗮𝘀𝗲 (Motor Proposal Service and OMS Insurance Starter) from 𝟱𝟬% 𝘁𝗼 𝟴𝟬% using Mockk and SonarQube, which reduced production bugs by 30%.
+ • 𝗢𝗽𝘁𝗶𝗺𝗶𝘇𝗲𝗱 𝗹𝗲𝗴𝗮𝗰𝘆 𝗔𝗣𝗜𝘀, improving response time by ~25% through query refactoring and backend performance tuning.
+ • 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗲𝗱 𝗔𝗣𝗜 𝘁𝗲𝘀𝘁𝗶𝗻𝗴 𝗳𝗹𝗼𝘄𝘀 with 𝗣𝗼𝘀𝘁𝗺𝗮𝗻, decreasing QA cycles by 20% and improving confidence in regression releases Motor Paytm Insurance• 𝗗𝗲𝗹𝗶𝘃𝗲𝗿𝗲𝗱 𝗮 𝗥𝗘𝗦𝗧𝗳𝘂𝗹 𝗘-𝗟𝗶𝗯𝗿𝗮𝗿𝘆 𝗠𝗩𝗣 in 8 weeks using 𝗞𝗼𝘁𝗹𝗶𝗻, 𝗦𝗽𝗿𝗶𝗻𝗴 𝗕𝗼𝗼𝘁, and 𝗠𝘆𝗦𝗤𝗟, enabling book and author CRUD with filtering and pagination to improve content discoverability.   • 𝗔𝗽𝗽𝗹𝗶𝗲𝗱 𝗰𝗹𝗲𝗮𝗻 𝗮𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝗽𝗿𝗶𝗻𝗰𝗶𝗽𝗹𝗲𝘀 and scalable controller-service design, reducing technical debt and enabling faster feature iterations.   • 𝗜𝗻𝗰𝗿𝗲𝗮𝘀𝗲𝗱 𝘁𝗲𝘀𝘁 𝗰𝗼𝘃𝗲𝗿𝗮𝗴𝗲 𝗶𝗻 𝗮𝗻 𝗲𝘅𝗶𝘀𝘁𝗶𝗻𝗴 𝗰𝗼𝗱𝗲𝗯𝗮𝘀𝗲 (Motor Proposal Service and OMS Insurance Starter) from 𝟱𝟬% 𝘁𝗼 𝟴𝟬% using Mockk and SonarQube, which reduced production bugs by 30%.   • 𝗢𝗽𝘁𝗶𝗺𝗶𝘇𝗲𝗱 𝗹𝗲𝗴𝗮𝗰𝘆 𝗔𝗣𝗜𝘀, improving response time by ~25% through query refactoring and backend performance tuning.   • 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗲𝗱 𝗔𝗣𝗜 𝘁𝗲𝘀𝘁𝗶𝗻𝗴 𝗳𝗹𝗼𝘄𝘀 with 𝗣𝗼𝘀𝘁𝗺𝗮𝗻, decreasing QA cycles by 20% and improving confidence in regression releases Motor Paytm Insurance
+Sonarqube, JUnit and +8 skills

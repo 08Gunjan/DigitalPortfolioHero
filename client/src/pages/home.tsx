@@ -5,7 +5,9 @@ import {
   Github, 
   Twitter, 
   Instagram, 
-  BookOpen
+  BookOpen,
+  Briefcase,
+  Heart
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
@@ -19,7 +21,6 @@ import { useState } from "react";
 
 export default function Home() {
   const [email, setEmail] = useState("");
-  const [subscribing, setSubscribing] = useState(false);
 
   const socialLinks = [
     { 
@@ -57,7 +58,6 @@ export default function Home() {
   const handleSubstackSubscribe = (e: React.FormEvent) => {
     e.preventDefault();
     if (email) {
-      // Open Substack with email pre-filled in new tab
       window.open(
         `https://boldproductjourney.substack.com/?email=${encodeURIComponent(email)}`,
         "_blank"
@@ -65,6 +65,54 @@ export default function Home() {
       setEmail("");
     }
   };
+
+  const professionalExperience = [
+    {
+      role: "Founder at MealMood (stealth)",
+      company: "MealMood",
+      period: "Jul 2025 - Oct 2025",
+      location: "Remote",
+      achievements: [
+        "Defined the problem statement, conducted user interviews, and translated insights into feature priorities and a clear product roadmap.",
+        "Created PRDs, user flows, wireframes, and acceptance criteria to maintain aligned, structured development.",
+        "Shipped a full-stack MVP solo, owning product discovery, UX, development, QA, and release cycles end-to-end."
+      ]
+    },
+    {
+      role: "Cloud Support Associate",
+      company: "Amazon Web Services (AWS)",
+      period: "Dec 2023 - Nov 2024",
+      location: "Bengaluru",
+      achievements: [
+        "Resolved 300+ high-impact customer issues across services like RDS, EC2, and S3, reducing average resolution time by 40–50%.",
+        "Simulated complex production issues by replicating customer environments, increasing first-contact resolution rate by 8%.",
+        "Enhanced customer onboarding by revising AWS RDS documentation, contributing to a 15% drop in escalations."
+      ]
+    },
+    {
+      role: "Software Engineer | Product Owner",
+      company: "Paytm",
+      period: "Jun 2022 - Mar 2023",
+      location: "Noida",
+      achievements: [
+        "Built and optimised 10+ RESTful APIs for Insurance Agent Onboarding using Kotlin and Spring Boot, reducing backend response time by 35%.",
+        "Designed and deployed microservices-based onboarding modules, enabling 10% faster feature delivery across teams.",
+        "Tested and validated all API endpoints using Postman, cutting QA turnaround time by 20%.",
+        "Resolved 15+ critical production issues, reducing average incident resolution time from 4 hours to 2.5 hours."
+      ]
+    },
+    {
+      role: "Software Development Engineer Intern",
+      company: "Paytm",
+      period: "Jan 2022 - Jun 2022",
+      location: "Noida",
+      achievement: [
+        "Delivered a RESTful E-Library MVP in 8 weeks using Kotlin, SpringBoot, and MySQL.",
+        "Increased test coverage from 50% to 80% using Mockk and SonarQube, reducing production bugs by 30%.",
+        "Optimized legacy APIs, improving response time by 25% and shortening QA cycles by 20%."
+      ]
+    }
+  ];
 
   return (
     <div className="min-h-screen bg-[#FDFCF8] text-[#1A1A1A] selection:bg-[#2D4F43] selection:text-white overflow-hidden font-sans">
@@ -116,9 +164,8 @@ export default function Home() {
           </motion.div>
         </div>
 
-        {/* Sparkles Background Container for the "Introduction" Text */}
+        {/* About Section */}
         <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto mb-32">
-          {/* Sparkles Layer */}
           <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
             <SparklesCore
               id="tsparticles"
@@ -132,7 +179,6 @@ export default function Home() {
             />
           </div>
 
-          {/* Content Layer */}
           <div className="relative z-10 p-4 lg:p-8">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
@@ -148,7 +194,6 @@ export default function Home() {
                 I'm drawn to roles where creation meets connection—<span className="font-medium text-[#1A1A1A]">Product Management</span>, <span className="font-medium text-[#1A1A1A]">Developer Advocacy</span>, and <span className="font-medium text-[#1A1A1A]">Community Building</span>—because that's where technology truly feels alive.
               </p>
 
-              {/* Personal Essence */}
               <div className="relative inline-block mx-auto pl-6 border-l border-[#D1D1C7] my-8 text-left max-w-2xl">
                 <p className="text-[#5C5C52] italic font-serif text-lg leading-relaxed">
                   "When I'm not diving into new products, you'll find me grounding myself in nature, volunteering, or sharing my belief that education and health should be universal—no exceptions."
@@ -174,6 +219,84 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Experience Section */}
+        <section id="experience" className="max-w-5xl mx-auto py-16 mb-32">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16"
+          >
+            <h2 className="font-serif text-4xl md:text-5xl text-[#1A1A1A] mb-4">Experience</h2>
+            <p className="text-[#4A4A4A] text-lg font-light">My journey through professional roles and community impact</p>
+          </motion.div>
+
+          {/* Professional Experience */}
+          <div className="mb-16">
+            <motion.h3
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
+            >
+              <Briefcase className="w-8 h-8 text-[#2D4F43]" />
+              Professional
+            </motion.h3>
+
+            <div className="space-y-6">
+              {professionalExperience.map((exp, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.1 }}
+                  className="border-l-4 border-[#2D4F43] pl-6 py-4 hover:bg-[#FDFCF8]/50 transition-colors rounded-r-xl"
+                >
+                  <div className="flex justify-between items-start gap-4 mb-2">
+                    <div>
+                      <h4 className="text-xl font-semibold text-[#1A1A1A]">{exp.role}</h4>
+                      <p className="text-[#2D4F43] font-medium">{exp.company}</p>
+                    </div>
+                    <span className="text-sm text-[#8A8A80] whitespace-nowrap">{exp.period}</span>
+                  </div>
+                  <p className="text-sm text-[#8A8A80] mb-4">{exp.location}</p>
+                  <ul className="space-y-2">
+                    {(exp.achievements || exp.achievement).map((achievement, i) => (
+                      <li key={i} className="text-[#4A4A4A] flex gap-3 text-sm">
+                        <span className="text-[#2D4F43] font-bold mt-1">•</span>
+                        <span>{achievement}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+
+          {/* Volunteering Section */}
+          <div>
+            <motion.h3
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
+            >
+              <Heart className="w-8 h-8 text-[#2D4F43]" />
+              Volunteering
+            </motion.h3>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="border-l-4 border-[#2D4F43] pl-6 py-4 bg-[#FDFCF8]/50 rounded-r-xl"
+            >
+              <p className="text-[#4A4A4A] text-center py-8">Volunteering experiences coming soon...</p>
+            </motion.div>
+          </div>
+        </section>
+
         {/* Contact Section */}
         <section id="contact" className="max-w-4xl mx-auto text-center space-y-12 py-16 border-t border-[#1A1A1A]/5">
           <motion.div
@@ -188,7 +311,6 @@ export default function Home() {
             </p>
           </motion.div>
 
-          {/* Social Links with Animation */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -197,7 +319,6 @@ export default function Home() {
             <SocialLinks socials={socialLinks} />
           </motion.div>
 
-          {/* Email Subscription for Substack */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -226,7 +347,6 @@ export default function Home() {
             </div>
           </motion.div>
 
-          {/* Resume Button */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
