@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, MoveRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
-import heroImage from "@assets/generated_images/abstract_organic_nature_texture,_deep_green_and_beige.png";
+import profileImage from "@assets/IMG_8907_1764440377828.JPG";
 
 export default function Home() {
   return (
@@ -46,6 +46,13 @@ export default function Home() {
               I’m drawn to roles where creation meets connection—<span className="font-medium text-[#1A1A1A]">Product Management</span>, <span className="font-medium text-[#1A1A1A]">Developer Advocacy</span>, and <span className="font-medium text-[#1A1A1A]">Community Building</span>—because that’s where technology truly feels alive.
             </p>
 
+            {/* Personal Essence moved here to be part of the text block */}
+            <div className="relative pl-6 border-l border-[#D1D1C7] my-8">
+              <p className="text-[#5C5C52] italic font-serif text-lg leading-relaxed">
+                "When I’m not diving into new products, you’ll find me grounding myself in nature, volunteering, or sharing my belief that education and health should be universal—no exceptions."
+              </p>
+            </div>
+
             <div className="pt-4 flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg" 
@@ -63,29 +70,24 @@ export default function Home() {
             </div>
           </motion.div>
 
+          {/* Image Column - Vertical Box */}
           <motion.div 
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 flex flex-col justify-between h-full space-y-12"
+            className="lg:col-span-5 h-full flex flex-col justify-start"
           >
-            <div className="relative pl-8 border-l border-[#D1D1C7]">
-              <p className="text-[#5C5C52] italic font-serif text-lg leading-relaxed">
-                "When I’m not diving into new products, you’ll find me grounding myself in nature, volunteering, or sharing my belief that education and health should be universal—no exceptions."
-              </p>
-            </div>
-
-            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#E6E6E0] group shadow-lg">
+            <div className="relative w-full rounded-2xl overflow-hidden bg-[#E6E6E0] shadow-lg">
+               {/* Vertical box container for the image */}
                <motion.img 
-                 initial={{ scale: 1.1 }}
+                 initial={{ scale: 1.05 }}
                  whileInView={{ scale: 1 }}
-                 transition={{ duration: 1.5, ease: "easeOut" }}
-                 src={heroImage}
-                 alt="Abstract organic nature texture"
-                 className="object-cover w-full h-full opacity-90 transition-all duration-700 group-hover:scale-105 group-hover:opacity-100"
+                 transition={{ duration: 1.2, ease: "easeOut" }}
+                 src={profileImage}
+                 alt="Gunjan"
+                 className="w-full h-auto object-contain"
                />
-               <div className="absolute inset-0 bg-[#2D4F43] mix-blend-color opacity-20 group-hover:opacity-10 transition-opacity duration-500"></div>
             </div>
           </motion.div>
         </div>
