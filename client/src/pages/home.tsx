@@ -1,63 +1,63 @@
 import { motion } from "framer-motion";
-import { 
-  ArrowRight, 
-  MoveRight, 
-  Linkedin, 
-  Github, 
-  Twitter, 
-  Instagram, 
-  Mail, 
-  FileText,
-  Download,
-  BookOpen
-} from "lucide-react";
+import { Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
 import { SparklesCore } from "@/components/ui/sparkles";
 import { RetroGrid } from "@/components/ui/retro-grid";
 import { Navbar } from "@/components/ui/navbar";
+import { SocialLinks } from "@/components/ui/social-links";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
 import resumeFile from "@assets/Gunjan_Resume_1764442278218.pdf";
+import { useState } from "react";
 
 export default function Home() {
+  const [email, setEmail] = useState("");
+  const [subscribing, setSubscribing] = useState(false);
+
   const socialLinks = [
     { 
       name: "LinkedIn", 
-      icon: Linkedin, 
-      href: "https://www.linkedin.com/in/gunjan-0803/",
-      color: "hover:text-[#0077B5]"
+      image: "💼",
+      href: "https://www.linkedin.com/in/gunjan-0803/"
     },
     { 
       name: "GitHub", 
-      icon: Github, 
-      href: "https://github.com/08Gunjan",
-      color: "hover:text-[#333]"
+      image: "🐙",
+      href: "https://github.com/08Gunjan"
     },
     { 
-      name: "X (Twitter)", 
-      icon: Twitter, 
-      href: "https://x.com/boldproduct",
-      color: "hover:text-[#1DA1F2]"
+      name: "X", 
+      image: "𝕏",
+      href: "https://x.com/boldproduct"
     },
     { 
       name: "Substack", 
-      icon: BookOpen, 
-      href: "https://boldproductjourney.substack.com/",
-      color: "hover:text-[#FF6719]"
+      image: "📧",
+      href: "https://boldproductjourney.substack.com/"
     },
     { 
       name: "Instagram", 
-      icon: Instagram, 
-      href: "https://www.instagram.com/boldproductjourney/",
-      color: "hover:text-[#E1306C]"
+      image: "📷",
+      href: "https://www.instagram.com/boldproductjourney/"
     },
     { 
       name: "Email", 
-      icon: Mail, 
-      href: "mailto:gunjanbajaj246@gmail.com",
-      color: "hover:text-[#EA4335]"
+      image: "✉️",
+      href: "mailto:gunjanbajaj246@gmail.com"
     },
   ];
+
+  const handleSubstackSubscribe = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email) {
+      // Open Substack with email pre-filled in new tab
+      window.open(
+        `https://boldproductjourney.substack.com/?email=${encodeURIComponent(email)}`,
+        "_blank"
+      );
+      setEmail("");
+    }
+  };
 
   return (
     <div className="min-h-screen bg-[#FDFCF8] text-[#1A1A1A] selection:bg-[#2D4F43] selection:text-white overflow-hidden font-sans">
@@ -135,16 +135,16 @@ export default function Home() {
               className="space-y-8 text-center"
             >
               <p className="text-lg md:text-xl leading-relaxed text-[#4A4A4A] font-light">
-                I’m Gunjan—a storyteller at heart, a curious product explorer, and someone who finds joy in every new digital experience. Whether it’s a fresh AI tool, a blooming community, or a clever product flow, I’m always learning, experimenting, and building.
+                I'm Gunjan—a storyteller at heart, a curious product explorer, and someone who finds joy in every new digital experience. Whether it's a fresh AI tool, a blooming community, or a clever product flow, I'm always learning, experimenting, and building.
               </p>
               <p className="text-lg md:text-xl leading-relaxed text-[#4A4A4A] font-light">
-                I’m drawn to roles where creation meets connection—<span className="font-medium text-[#1A1A1A]">Product Management</span>, <span className="font-medium text-[#1A1A1A]">Developer Advocacy</span>, and <span className="font-medium text-[#1A1A1A]">Community Building</span>—because that’s where technology truly feels alive.
+                I'm drawn to roles where creation meets connection—<span className="font-medium text-[#1A1A1A]">Product Management</span>, <span className="font-medium text-[#1A1A1A]">Developer Advocacy</span>, and <span className="font-medium text-[#1A1A1A]">Community Building</span>—because that's where technology truly feels alive.
               </p>
 
               {/* Personal Essence */}
               <div className="relative inline-block mx-auto pl-6 border-l border-[#D1D1C7] my-8 text-left max-w-2xl">
                 <p className="text-[#5C5C52] italic font-serif text-lg leading-relaxed">
-                  "When I’m not diving into new products, you’ll find me grounding myself in nature, volunteering, or sharing my belief that education and health should be universal—no exceptions."
+                  "When I'm not diving into new products, you'll find me grounding myself in nature, volunteering, or sharing my belief that education and health should be universal—no exceptions."
                 </p>
               </div>
 
@@ -168,43 +168,62 @@ export default function Home() {
         </div>
 
         {/* Contact Section */}
-        <section id="contact" className="max-w-4xl mx-auto text-center space-y-16 py-16 border-t border-[#1A1A1A]/5">
+        <section id="contact" className="max-w-4xl mx-auto text-center space-y-12 py-16 border-t border-[#1A1A1A]/5">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="space-y-6"
+            className="space-y-4"
           >
             <h2 className="font-serif text-4xl md:text-5xl text-[#1A1A1A]">Let's Connect</h2>
-            <p className="text-[#4A4A4A] text-lg font-light max-w-xl mx-auto">
+            <p className="text-[#4A4A4A] text-lg font-light">
               Whether you want to chat about product, community building, or just say hello—I'd love to hear from you.
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 max-w-2xl mx-auto">
-            {socialLinks.map((social, index) => (
-              <motion.a
-                key={social.name}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition-all duration-300 group border border-[#1A1A1A]/5 hover:border-[#2D4F43]/20"
-              >
-                <social.icon className={`w-8 h-8 text-[#4A4A4A] transition-colors duration-300 ${social.color} group-hover:scale-110`} />
-                <span className="text-sm font-medium text-[#1A1A1A]">{social.name}</span>
-              </motion.a>
-            ))}
-          </div>
+          {/* Social Links with Animation */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+          >
+            <SocialLinks socials={socialLinks} />
+          </motion.div>
 
+          {/* Email Subscription for Substack */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="pt-8"
+          >
+            <div className="max-w-md mx-auto">
+              <form onSubmit={handleSubstackSubscribe} className="flex gap-2">
+                <input
+                  type="email"
+                  placeholder="Enter your email..."
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                  className="flex-1 px-4 py-3 rounded-full border border-[#1A1A1A]/10 bg-white text-[#1A1A1A] placeholder-[#8A8A80] focus:outline-none focus:border-[#2D4F43] focus:ring-2 focus:ring-[#2D4F43]/10 transition-all"
+                />
+                <Button 
+                  type="submit"
+                  size="lg" 
+                  className="bg-[#2D4F43] hover:bg-[#233E34] text-white rounded-full px-6 h-12 font-medium transition-all duration-300 hover:scale-105 cursor-pointer whitespace-nowrap"
+                >
+                  Subscribe
+                </Button>
+              </form>
+              <p className="text-xs text-[#8A8A80] mt-2">Subscribe to get updates on product insights & bold ideas</p>
+            </div>
+          </motion.div>
+
+          {/* Resume Button */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
           >
             <a 
               href={resumeFile} 
@@ -216,7 +235,7 @@ export default function Home() {
                 size="lg" 
                 className="bg-[#1A1A1A] hover:bg-[#000] text-white rounded-full px-8 h-14 text-base font-medium transition-all duration-300 hover:scale-105 flex items-center gap-2 cursor-pointer"
               >
-                <FileText className="w-5 h-5" />
+                <Mail className="w-5 h-5" />
                 View Resume
               </Button>
             </a>
