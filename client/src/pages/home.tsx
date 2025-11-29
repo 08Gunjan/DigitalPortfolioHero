@@ -50,7 +50,7 @@ export default function Home() {
 
           {/* Content Layer */}
           <div className="relative z-10 p-4 lg:p-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-24 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-32 items-center">
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -95,17 +95,14 @@ export default function Home() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                className="lg:col-span-5 h-full flex flex-col justify-start pr-8" 
+                className="lg:col-span-5 w-full flex justify-center lg:justify-end pr-8" 
               >
-                <div className="relative w-full rounded-2xl overflow-hidden bg-[#E6E6E0] shadow-lg">
+                <div className="relative w-full max-w-md rounded-2xl overflow-hidden bg-[#E6E6E0] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border-8 border-white">
                    {/* Vertical box container for the image */}
-                   <motion.img 
-                     initial={{ scale: 1.05 }}
-                     whileInView={{ scale: 1 }}
-                     transition={{ duration: 1.2, ease: "easeOut" }}
+                   <img 
                      src={profileImage}
                      alt="Gunjan"
-                     className="w-full h-auto object-contain"
+                     className="w-full h-auto object-cover block"
                    />
                 </div>
               </motion.div>
