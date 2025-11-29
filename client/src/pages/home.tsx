@@ -75,7 +75,8 @@ export default function Home() {
       achievements: [
         "Defined the problem statement, conducted user interviews, and translated insights into feature priorities and a clear product roadmap.",
         "Created PRDs, user flows, wireframes, and acceptance criteria to maintain aligned, structured development.",
-        "Shipped a full-stack MVP solo, owning product discovery, UX, development, QA, and release cycles end-to-end."
+        "Designed and implemented core features using Lovable + Supabase, ensuring seamless onboarding and authentication for users and enabling 50+ landing-page validators to confirm demand before scaling.",
+        "Shipped a full-stack MVP solo, owning product discovery, UX, development, QA, and release cycles end-to-end, enabling 100+ early users to test the product in real usage conditions."
       ]
     },
     {
