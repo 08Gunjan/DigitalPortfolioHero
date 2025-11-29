@@ -3,6 +3,7 @@ import { ArrowRight, MoveRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
 import { SparklesCore } from "@/components/ui/sparkles";
+import { RetroGrid } from "@/components/ui/retro-grid";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
 
 export default function Home() {
@@ -32,22 +33,26 @@ export default function Home() {
       {/* Rest of the content - revealed on scroll */}
       <main className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 lg:px-24 pb-24">
         
-        {/* Image Section - Centered with Padding */}
-        <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="w-full flex justify-center py-24"
-        >
-          <div className="relative w-full max-w-md rounded-2xl overflow-hidden bg-[#E6E6E0] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border-8 border-white">
-             <img 
-               src={profileImage}
-               alt="Gunjan"
-               className="w-full h-auto object-cover block"
-             />
-          </div>
-        </motion.div>
+        {/* Image Section with Retro Grid Background */}
+        <div className="relative w-full overflow-hidden py-24 flex justify-center">
+          <RetroGrid className="absolute inset-0 z-0 opacity-60" />
+          
+          <motion.div 
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+            className="relative z-10 w-full flex justify-center"
+          >
+            <div className="relative w-full max-w-md rounded-2xl overflow-hidden bg-[#E6E6E0] shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-500 border-8 border-white">
+               <img 
+                 src={profileImage}
+                 alt="Gunjan"
+                 className="w-full h-auto object-cover block"
+               />
+            </div>
+          </motion.div>
+        </div>
 
         {/* Sparkles Background Container for the "Introduction" Text */}
         <div className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto">
