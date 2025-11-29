@@ -1,5 +1,12 @@
 import { motion } from "framer-motion";
-import { Mail } from "lucide-react";
+import { 
+  Mail, 
+  Linkedin, 
+  Github, 
+  Twitter, 
+  Instagram, 
+  BookOpen
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
 import { SparklesCore } from "@/components/ui/sparkles";
@@ -17,32 +24,32 @@ export default function Home() {
   const socialLinks = [
     { 
       name: "LinkedIn", 
-      image: "💼",
+      icon: Linkedin,
       href: "https://www.linkedin.com/in/gunjan-0803/"
     },
     { 
       name: "GitHub", 
-      image: "🐙",
+      icon: Github,
       href: "https://github.com/08Gunjan"
     },
     { 
       name: "X", 
-      image: "𝕏",
+      icon: Twitter,
       href: "https://x.com/boldproduct"
     },
     { 
       name: "Substack", 
-      image: "📧",
+      icon: BookOpen,
       href: "https://boldproductjourney.substack.com/"
     },
     { 
       name: "Instagram", 
-      image: "📷",
+      icon: Instagram,
       href: "https://www.instagram.com/boldproductjourney/"
     },
     { 
       name: "Email", 
-      image: "✉️",
+      icon: Mail,
       href: "mailto:gunjanbajaj246@gmail.com"
     },
   ];
