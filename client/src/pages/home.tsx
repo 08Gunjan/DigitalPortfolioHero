@@ -72,6 +72,8 @@ export default function Home() {
       company: "MealMood",
       period: "Jul 2025 - Oct 2025",
       location: "Remote",
+      description: "Know what to eat for how you feel. Get instant meal suggestions based on your mood. Find recipes to cook at home or nearby restaurants to order from. Build your personal mood-food journal.",
+      link: "https://moodmeal-muse.lovable.app/app",
       achievements: [
         "Defined the problem statement, conducted user interviews, and translated insights into feature priorities and a clear product roadmap.",
         "Created PRDs, user flows, wireframes, and acceptance criteria to maintain aligned, structured development.",
@@ -261,7 +263,25 @@ export default function Home() {
                     </div>
                     <span className="text-sm text-[#8A8A80] whitespace-nowrap">{exp.period}</span>
                   </div>
-                  <p className="text-sm text-[#8A8A80] mb-4">{exp.location}</p>
+                  <p className="text-sm text-[#8A8A80] mb-3">{exp.location}</p>
+                  
+                  {exp.description && (
+                    <p className="text-[#4A4A4A] italic text-sm mb-4 bg-white/50 px-3 py-2 rounded-lg border-l-2 border-[#E8EEDE]">
+                      {exp.description}
+                    </p>
+                  )}
+                  
+                  {exp.link && (
+                    <a 
+                      href={exp.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-block text-sm font-medium text-[#2D4F43] hover:text-[#233E34] underline underline-offset-2 mb-4 transition-colors"
+                    >
+                      View Project →
+                    </a>
+                  )}
+                  
                   <ul className="space-y-2">
                     {(exp.achievements || exp.achievement).map((achievement, i) => (
                       <li key={i} className="text-[#4A4A4A] flex gap-3 text-sm">
