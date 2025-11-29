@@ -16,6 +16,7 @@ import { RetroGrid } from "@/components/ui/retro-grid";
 import { Navbar } from "@/components/ui/navbar";
 import { SocialLinks } from "@/components/ui/social-links";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
+import mealMoodImage from "@assets/Screenshot 2025-11-30 at 12.47.29 AM_1764443859741.png";
 import resumeFile from "@assets/Gunjan_Resume_1764442278218.pdf";
 import { useState } from "react";
 
@@ -280,6 +281,16 @@ export default function Home() {
                     >
                       View Project →
                     </a>
+                  )}
+                  
+                  {exp.company === "MealMood" && mealMoodImage && (
+                    <div className="mb-4 rounded-lg overflow-hidden shadow-md">
+                      <img 
+                        src={mealMoodImage} 
+                        alt="MealMood app screenshot"
+                        className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
                   )}
                   
                   <ul className="space-y-2">
