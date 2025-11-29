@@ -1,13 +1,64 @@
 import { motion } from "framer-motion";
-import { ArrowRight, MoveRight } from "lucide-react";
+import { 
+  ArrowRight, 
+  MoveRight, 
+  Linkedin, 
+  Github, 
+  Twitter, 
+  Instagram, 
+  Mail, 
+  FileText,
+  Download,
+  BookOpen
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
 import { SparklesCore } from "@/components/ui/sparkles";
 import { RetroGrid } from "@/components/ui/retro-grid";
 import { Navbar } from "@/components/ui/navbar";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
+import resumeFile from "@assets/Gunjan_Resume_1764442278218.pdf";
 
 export default function Home() {
+  const socialLinks = [
+    { 
+      name: "LinkedIn", 
+      icon: Linkedin, 
+      href: "https://www.linkedin.com/in/gunjan-0803/",
+      color: "hover:text-[#0077B5]"
+    },
+    { 
+      name: "GitHub", 
+      icon: Github, 
+      href: "https://github.com/08Gunjan",
+      color: "hover:text-[#333]"
+    },
+    { 
+      name: "X (Twitter)", 
+      icon: Twitter, 
+      href: "https://x.com/boldproduct",
+      color: "hover:text-[#1DA1F2]"
+    },
+    { 
+      name: "Substack", 
+      icon: BookOpen, 
+      href: "https://boldproductjourney.substack.com/",
+      color: "hover:text-[#FF6719]"
+    },
+    { 
+      name: "Instagram", 
+      icon: Instagram, 
+      href: "https://www.instagram.com/boldproductjourney/",
+      color: "hover:text-[#E1306C]"
+    },
+    { 
+      name: "Email", 
+      icon: Mail, 
+      href: "mailto:gunjanbajaj246@gmail.com",
+      color: "hover:text-[#EA4335]"
+    },
+  ];
+
   return (
     <div className="min-h-screen bg-[#FDFCF8] text-[#1A1A1A] selection:bg-[#2D4F43] selection:text-white overflow-hidden font-sans">
       
@@ -59,7 +110,7 @@ export default function Home() {
         </div>
 
         {/* Sparkles Background Container for the "Introduction" Text */}
-        <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto">
+        <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto mb-32">
           {/* Sparkles Layer */}
           <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
             <SparklesCore
@@ -115,6 +166,62 @@ export default function Home() {
             </motion.div>
           </div>
         </div>
+
+        {/* Contact Section */}
+        <section id="contact" className="max-w-4xl mx-auto text-center space-y-16 py-16 border-t border-[#1A1A1A]/5">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="space-y-6"
+          >
+            <h2 className="font-serif text-4xl md:text-5xl text-[#1A1A1A]">Let's Connect</h2>
+            <p className="text-[#4A4A4A] text-lg font-light max-w-xl mx-auto">
+              Whether you want to chat about product, community building, or just say hello—I'd love to hear from you.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 max-w-2xl mx-auto">
+            {socialLinks.map((social, index) => (
+              <motion.a
+                key={social.name}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="flex flex-col items-center gap-3 p-6 rounded-2xl bg-white shadow-sm hover:shadow-md transition-all duration-300 group border border-[#1A1A1A]/5 hover:border-[#2D4F43]/20"
+              >
+                <social.icon className={`w-8 h-8 text-[#4A4A4A] transition-colors duration-300 ${social.color} group-hover:scale-110`} />
+                <span className="text-sm font-medium text-[#1A1A1A]">{social.name}</span>
+              </motion.a>
+            ))}
+          </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="pt-8"
+          >
+            <a 
+              href={resumeFile} 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="inline-block"
+            >
+              <Button 
+                size="lg" 
+                className="bg-[#1A1A1A] hover:bg-[#000] text-white rounded-full px-8 h-14 text-base font-medium transition-all duration-300 hover:scale-105 flex items-center gap-2 cursor-pointer"
+              >
+                <FileText className="w-5 h-5" />
+                View Resume
+              </Button>
+            </a>
+          </motion.div>
+        </section>
 
         <motion.div 
           initial={{ opacity: 0 }}
