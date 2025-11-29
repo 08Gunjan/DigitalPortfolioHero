@@ -4,12 +4,16 @@ import { Button } from "@/components/ui/button";
 import { WavyBackground } from "@/components/ui/wavy-background";
 import { SparklesCore } from "@/components/ui/sparkles";
 import { RetroGrid } from "@/components/ui/retro-grid";
+import { Navbar } from "@/components/ui/navbar";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#FDFCF8] text-[#1A1A1A] selection:bg-[#2D4F43] selection:text-white overflow-hidden font-sans">
       
+      {/* Navigation Bar */}
+      <Navbar />
+
       {/* First Glimpse - Hero Section with Wavy Background */}
       <WavyBackground 
         className="max-w-4xl mx-auto px-6 text-center" 
@@ -55,7 +59,7 @@ export default function Home() {
         </div>
 
         {/* Sparkles Background Container for the "Introduction" Text */}
-        <div className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto">
+        <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto">
           {/* Sparkles Layer */}
           <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
             <SparklesCore
