@@ -15,8 +15,13 @@ import { SparklesCore } from "@/components/ui/sparkles";
 import { RetroGrid } from "@/components/ui/retro-grid";
 import { Navbar } from "@/components/ui/navbar";
 import { SocialLinks } from "@/components/ui/social-links";
+import { FlipCard } from "@/components/ui/flip-card";
+// import { Carousel, CarouselContent, CarouselItem, CarouselPrevious, CarouselNext } from "@/components/ui/carousel";
 import profileImage from "@assets/IMG_8907_1764441023125.JPG";
-import mealMoodImage from "@assets/Screenshot 2025-11-30 at 12.47.29 AM_1764443859741.png";
+import mealMoodImage from "@assets/meal-mood-screenshot.png";
+import volunteeringImage from "@assets/volunteering-children.png";
+import heySuccessImage from "@assets/hey-success-whats-next.png";
+import awsBackgroundImage from "@assets/aws-background.png";
 import resumeFile from "@assets/Gunjan_Resume_1764442278218.pdf";
 import { useState } from "react";
 
@@ -88,9 +93,11 @@ export default function Home() {
       period: "Dec 2023 - Nov 2024",
       location: "Bengaluru",
       achievements: [
-        "Resolved 300+ high-impact customer issues across services like RDS, EC2, and S3, reducing average resolution time by 40–50%.",
-        "Simulated complex production issues by replicating customer environments, increasing first-contact resolution rate by 8%.",
-        "Enhanced customer onboarding by revising AWS RDS documentation, contributing to a 15% drop in escalations."
+        "Resolved 300+ customer cases, collaborating with cross-functional teams working on AWS services like RDS, IAM, EKS, and ECS, reducing issue resolution time by 40-50% and ensuring SLA compliance.",
+        "Replicated customer environments in AWS Labs for accurate debugging and validation, enhancing solution delivery and customer satisfaction.",
+        "Improved AWS RDS documentation, resulting in a 15% reduction in customer escalations and streamlining the onboarding process for new users.",
+        "Developed automation scripts to optimise troubleshooting workflows, reducing manual effort by 20% and improving efficiency.",
+        "Collaborated with engineering and business teams across various AWS services, refining cloud database solutions and customer support workflows, driving operational improvements.",
       ]
     },
     {
@@ -99,10 +106,11 @@ export default function Home() {
       period: "Jun 2022 - Mar 2023",
       location: "Noida",
       achievements: [
-        "Built and optimised 10+ RESTful APIs for Insurance Agent Onboarding using Kotlin and Spring Boot, reducing backend response time by 35%.",
-        "Designed and deployed microservices-based onboarding modules, enabling 10% faster feature delivery across teams.",
-        "Tested and validated all API endpoints using Postman, cutting QA turnaround time by 20%.",
-        "Resolved 15+ critical production issues, reducing average incident resolution time from 4 hours to 2.5 hours."
+        "Built and optimised 10+ RESTful APIs for the Insurance Agent Onboarding platform using Kotlin and Spring Boot, reducing backend response time by 35% and supporting smoother data exchange between services.",
+        "Designed and deployed microservices-based architecture for onboarding workflows, enabling modular development, independent scaling, and faster feature rollouts.",
+        "Tested and validated all API endpoints using Postman, enabling early bug detection and cutting QA turnaround time by 20%.",
+        "Resolved 15+ critical production issues, collaborating with product and QA teams to reduce average incident resolution time from 4 hours to 2.5 hours, improving service reliability.",
+        "Integrated Kafka for asynchronous communication between microservices, increasing message throughput and system scalability under high-load scenarios.",
       ]
     },
     {
@@ -111,9 +119,40 @@ export default function Home() {
       period: "Jan 2022 - Jun 2022",
       location: "Noida",
       achievement: [
-        "Delivered a RESTful E-Library MVP in 8 weeks using Kotlin, SpringBoot, and MySQL.",
-        "Increased test coverage from 50% to 80% using Mockk and SonarQube, reducing production bugs by 30%.",
-        "Optimized legacy APIs, improving response time by 25% and shortening QA cycles by 20%."
+        "Delivered a RESTful E-Library MVP in 8 weeks using Kotlin, Spring Boot, and MySQL, enabling book and author CRUD with filtering and pagination to improve content discoverability.",
+        "Applied clean architecture principles and scalable controller-service design, reducing technical debt and enabling faster feature iterations.",
+        "Increased test coverage in an existing codebase (Motor Proposal Service and OMS Insurance Starter) from 50% to 80% using Mockk and SonarQube, which reduced production bugs by 30%.",
+        "Optimized legacy APIs, improving response time by ~25% through query refactoring and backend performance tuning.",
+        "Automated API testing flows with Postman, decreasing QA cycles by 20% and improving confidence in regression releases Motor Paytm Insurance",
+      ]
+    }
+  ];
+
+  const volunteeringExperiences = [
+    {
+      role: "Volunteer – Operations, Events & Community Coordinator",
+      company: "Indian Culture Hostel",
+      period: "Oct 2025 - Nov 2025",
+      location: "Rishikesh",
+      achievements: [
+        "Led the hostel operations independently for 5 days during the owner’s absence, ensuring smooth management and a positive experience for all residents.",
+        "Bridged communication gaps for staff who didn’t speak English, coordinating daily tasks, schedules, and issue escalation with clarity.",
+        "Organized engaging community events, including a henna workshop and multiple game nights, boosting resident interaction and creating a warm, inclusive atmosphere.",
+        "Supported kitchen operations — from taking orders to occasionally preparing food — maintaining accuracy, hygiene, and timely service.",
+        "Managed guest queries, check-ins, check-outs, and conflict resolution with professionalism and empathy.",
+        "Oversaw facility upkeep and ensured all hostel rules and standards were followed.",
+        "Demonstrated strong ownership, adaptability, and leadership across operations, community building, and hospitality.",
+      ]
+    },
+    {
+      role: "Volunteer – Education, Resources & Community Building",
+      company: "Radha Krishna Gaushala",
+      period: "Sep 2025 - Present",
+      location: "",
+      achievements: [
+        "Completed the distribution of stationery, books, and learning essentials for 120 underprivileged children.",
+        "Organised and delivered 100 school bags to ensure students had the resources required for daily learning.",
+        "Built and executed social media awareness campaigns on Instagram, attracting donors and expanding the organisation’s supporter base.",
       ]
     }
   ];
@@ -137,10 +176,18 @@ export default function Home() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+          className="md:flex md:flex-row md:items-center md:justify-center md:text-left md:space-x-8"
         >
-          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl leading-[1.1] tracking-tight text-[#1A1A1A]">
+          <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl leading-[1.1] tracking-tight text-[#1A1A1A] md:w-2/3">
             I explore the world through <span className="italic text-[#2D4F43]">stories</span>, <span className="italic text-[#2D4F43]">products</span>, and <span className="italic text-[#2D4F43]">people</span>.
           </h1>
+          <div className="mt-8 md:mt-0 md:w-1/3 flex justify-center">
+            <img 
+              src={profileImage}
+              alt="Hero Image"
+              className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover shadow-lg"
+            />
+          </div>
         </motion.div>
       </WavyBackground>
 
@@ -148,7 +195,7 @@ export default function Home() {
       <main className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 lg:px-24 pb-24">
         
         {/* Image Section with Retro Grid Background */}
-        <div className="relative w-full overflow-hidden py-24 flex justify-center">
+        {/* <div className="relative w-full overflow-hidden py-24 flex justify-center">
           <RetroGrid className="absolute inset-0 z-0 opacity-60" />
           
           <motion.div 
@@ -166,10 +213,10 @@ export default function Home() {
                />
             </div>
           </motion.div>
-        </div>
+        </div> */}
 
         {/* About Section */}
-        <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto mb-32">
+        <div id="about" className="relative rounded-3xl overflow-hidden max-w-4xl mx-auto mb-32 scroll-mt-[80px]">
           <div className="absolute inset-0 w-full h-full z-0 pointer-events-none">
             <SparklesCore
               id="tsparticles"
@@ -183,7 +230,7 @@ export default function Home() {
             />
           </div>
 
-          <div className="relative z-10 p-4 lg:p-8">
+          <div className="relative z-10 p-4 lg:p-8 py-16">
             <motion.div 
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -215,6 +262,9 @@ export default function Home() {
                   variant="outline" 
                   size="lg" 
                   className="border-[#1A1A1A] text-[#1A1A1A] hover:bg-[#F5F5F0] rounded-full px-8 h-14 text-base font-medium bg-transparent transition-all duration-300 cursor-pointer"
+                  onClick={() => {
+                    document.getElementById("experience")?.scrollIntoView({ behavior: "smooth" });
+                  }}
                 >
                   Know My Journey
                 </Button>
@@ -224,7 +274,7 @@ export default function Home() {
         </div>
 
         {/* Experience Section */}
-        <section id="experience" className="max-w-5xl mx-auto py-16 mb-32">
+        <section id="experience" className="max-w-5xl mx-auto py-16 mb-32 scroll-mt-[80px]">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -237,97 +287,147 @@ export default function Home() {
 
           {/* Professional Experience */}
           <div className="mb-16">
-            <motion.h3
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
-            >
-              <Briefcase className="w-8 h-8 text-[#2D4F43]" />
-              Professional
-            </motion.h3>
+              <motion.h3
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
+              >
+                <Briefcase className="w-8 h-8 text-[#2D4F43]" />
+                Professional
+              </motion.h3>
 
-            <div className="space-y-6">
-              {professionalExperience.map((exp, index) => (
-                <motion.div
-                  key={index}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
-                  className="border-l-4 border-[#2D4F43] pl-6 py-4 hover:bg-[#FDFCF8]/50 transition-colors rounded-r-xl"
-                >
-                  <div className="flex justify-between items-start gap-4 mb-2">
-                    <div>
-                      <h4 className="text-xl font-semibold text-[#1A1A1A]">{exp.role}</h4>
-                      <p className="text-[#2D4F43] font-medium">{exp.company}</p>
-                    </div>
-                    <span className="text-sm text-[#8A8A80] whitespace-nowrap">{exp.period}</span>
-                  </div>
-                  <p className="text-sm text-[#8A8A80] mb-3">{exp.location}</p>
-                  
-                  {exp.description && (
-                    <p className="text-[#4A4A4A] italic text-sm mb-4 bg-white/50 px-3 py-2 rounded-lg border-l-2 border-[#E8EEDE]">
-                      {exp.description}
-                    </p>
-                  )}
-                  
-                  {exp.link && (
-                    <a 
-                      href={exp.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block text-sm font-medium text-[#2D4F43] hover:text-[#233E34] underline underline-offset-2 mb-4 transition-colors"
-                    >
-                      View Project →
-                    </a>
-                  )}
-                  
-                  {exp.company === "MealMood" && mealMoodImage && (
-                    <div className="mb-4 rounded-lg overflow-hidden shadow-md">
-                      <img 
-                        src={mealMoodImage} 
-                        alt="MealMood app screenshot"
-                        className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
+              <div className="relative space-y-12 lg:space-y-16">
+                <div className="absolute left-1/2 -translate-x-1/2 w-0.5 bg-[#E8EEDE] h-full hidden md:block"></div>
+
+                {professionalExperience.map((exp, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: index * 0.1 }}
+                    className="relative md:grid md:grid-cols-2 md:gap-8 items-center md:[&:nth-child(even)>div]:order-2"
+                  >
+                    {/* Timeline dot */}
+                    <div className="absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#2D4F43] z-10 hidden md:block"></div>
+
+                    {/* Content on left/right */}
+                    <div className="md:col-span-1 flex justify-center md:[&:nth-child(odd)]:justify-end md:[&:nth-child(even)]:justify-start">
+                      <FlipCard
+                        className="w-full max-w-sm h-[400px]"
+                        front={
+                          <div 
+                            className="p-6 flex flex-col justify-between items-start text-left bg-white rounded-lg shadow-md border border-[#E8EEDE] h-full relative overflow-hidden"
+                          >
+                            <div className="relative z-10">
+                              <h4 className="text-xl font-semibold text-[#1A1A1A] mb-1">{exp.role}</h4>
+                              <p className="text-[#2D4F43] font-medium mb-1">{exp.company}</p>
+                              <p className="text-sm text-[#8A8A80] mb-2">{exp.period}{exp.location && ` | ${exp.location}`}</p>
+                              {exp.description && (
+                                <p className="text-[#4A4A4A] italic text-sm mb-3 line-clamp-3">{exp.description}</p>
+                              )}
+                            </div>
+                            {exp.link && (
+                              <a 
+                                href={exp.link}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-block text-sm font-medium text-[#2D4F43] hover:text-[#233E34] underline underline-offset-2 mt-auto relative z-10 transition-colors"
+                              >
+                                View Project →
+                              </a>
+                            )}
+                          </div>
+                        }
+                        back={
+                          <div className="p-6 bg-white rounded-lg shadow-md border border-[#E8EEDE] text-left flex flex-col h-full">
+                            <h4 className="text-xl font-semibold text-[#1A1A1A] mb-3">Key Contributions:</h4>
+                            <ul className="space-y-2 text-sm text-[#4A4A4A] flex-grow overflow-y-auto pr-2">
+                              {(exp.achievements || exp.achievement).map((achievement, i) => (
+                                <li key={i} className="flex gap-3">
+                                  <span className="text-[#2D4F43] font-bold mt-1">•</span>
+                                  <span>{achievement}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        }
                       />
                     </div>
-                  )}
-                  
-                  <ul className="space-y-2">
-                    {(exp.achievements || exp.achievement).map((achievement, i) => (
-                      <li key={i} className="text-[#4A4A4A] flex gap-3 text-sm">
-                        <span className="text-[#2D4F43] font-bold mt-1">•</span>
-                        <span>{achievement}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </motion.div>
-              ))}
+
+                    {/* Timeframe on right */}
+                    <div className="md:col-span-1 flex justify-center md:[&:nth-child(odd)]:justify-start md:[&:nth-child(even)]:justify-end">
+                      <span className="text-lg md:text-xl font-bold text-[#1A1A1A] mt-4 md:mt-0 md:w-32 text-center md:text-left">
+                        {exp.period}
+                      </span>
+                    </div>
+
+                  </motion.div>
+                ))}
+              </div>
             </div>
-          </div>
 
-          {/* Volunteering Section */}
-          <div>
-            <motion.h3
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
-            >
-              <Heart className="w-8 h-8 text-[#2D4F43]" />
-              Volunteering
-            </motion.h3>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="border-l-4 border-[#2D4F43] pl-6 py-4 bg-[#FDFCF8]/50 rounded-r-xl"
-            >
-              <p className="text-[#4A4A4A] text-center py-8">Volunteering experiences coming soon...</p>
-            </motion.div>
-          </div>
         </section>
+
+        {/* Volunteering Section */}
+        <div>
+          <motion.h3
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="flex items-center gap-3 text-2xl md:text-3xl font-serif text-[#1A1A1A] mb-8"
+          >
+            <Heart className="w-8 h-8 text-[#2D4F43]" />
+            Volunteering
+          </motion.h3>
+
+          <div className="flex flex-col items-center space-y-8">
+            {volunteeringExperiences.map((exp, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="w-full flex justify-center"
+              >
+                <FlipCard
+                  className="w-full max-w-sm h-[450px]"
+                  front={
+                    <div className="p-6 flex flex-col justify-between items-start text-left bg-white rounded-lg shadow-md border border-[#E8EEDE]">
+                      <div>
+                        <h4 className="text-xl font-semibold text-[#1A1A1A] mb-1">{exp.role}</h4>
+                        <p className="text-[#2D4F43] font-medium mb-1">{exp.company}</p>
+                        <p className="text-sm text-[#8A8A80] mb-2">{exp.period}{exp.location && ` | ${exp.location}`}</p>
+                        {exp.image && (
+                          <img
+                            src={exp.image}
+                            alt={exp.role}
+                            className="w-full h-auto object-contain mt-3 rounded-lg"
+                          />
+                        )}
+                      </div>
+                    </div>
+                  }
+                  back={
+                    <div className="p-6 bg-white rounded-lg shadow-md border border-[#E8EEDE] text-left flex flex-col h-full">
+                      <h4 className="text-xl font-semibold text-[#1A1A1A] mb-3">Key Contributions:</h4>
+                      <ul className="space-y-2 text-sm text-[#4A4A4A] flex-grow overflow-y-auto pr-2">
+                        {exp.achievements.map((achievement, i) => (
+                          <li key={i} className="flex gap-3">
+                            <span className="text-[#2D4F43] font-bold mt-1">•</span>
+                            <span>{achievement}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  }
+                />
+              </motion.div>
+            ))}
+          </div>
+        </div>
 
         {/* Contact Section */}
         <section id="contact" className="max-w-4xl mx-auto text-center space-y-12 py-16 border-t border-[#1A1A1A]/5">
